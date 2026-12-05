@@ -1,0 +1,15 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local runtime SQLite databases & logs (never commit user credentials or live store DB)
+pharmacy_management/data/*.db
+pharmacy_management/data/*.db-journal
+pharmacy_management/logs/*.log
+
+# IDE / OS artifacts
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
